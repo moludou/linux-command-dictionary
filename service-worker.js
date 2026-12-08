@@ -1,4 +1,4 @@
-const CACHE_NAME = "linux-command-dictionary-v45-classroom-link";
+const CACHE_NAME = "linux-command-dictionary-v46-ft-shmup-link";
 const APP_FILES = [
   "./",
   "./index.html",
@@ -19,7 +19,7 @@ const APP_FILES = [
   "./born2beroot/app.js",
   "./born2beroot/app.js?v=36",
   "./hub.css",
-  "./hub.css?v=24",
+  "./hub.css?v=25",
   "./reminder/",
   "./reminder/index.html",
   "./reminder/styles.css",
